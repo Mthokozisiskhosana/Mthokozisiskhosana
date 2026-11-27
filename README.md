@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @Mthokozisiskhosana
-- 👀 I’m interested in Technology as a whole
-- 🌱 I’m currently learning computer science 
-- 💞️ I’m looking to collaborate on finding more information about programming 
-- 📫 How to reach me Facebook:Mthokozisi L Skhosana 
+- 👀 I’m interested in Data Science, Machine Learning and AI
+- 🌱 BSc Mathematical Sciences Majored in Computer Sciences and Statistics
+- 📫 How to reach me Linkedin:Mthokozisi Victor Skhosana
 - 😄 Pronouns: ...
 - ⚡ Fun fact: Bizinga
 
